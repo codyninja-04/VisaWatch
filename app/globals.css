@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-surface text-ink antialiased;
+  }
+}
+
+/* Thin, quiet scrollbars for the chat and timeline strips. */
+.scroll-quiet {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+.scroll-quiet::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.scroll-quiet::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
